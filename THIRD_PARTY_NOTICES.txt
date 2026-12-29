@@ -1,0 +1,82 @@
+THIRD-PARTY PHOTOGRAPH NOTICES
+
+The photographs displayed in site/assets/photos/ and site/assets/og-card.jpg
+are sourced from Wikimedia Commons under Creative Commons or Public Domain
+terms. They are NOT covered by the proprietary All Rights Reserved license in
+LICENSE. Each photograph below lists its original title, author/copyright
+holder, source URL, license, and local modifications.
+
+1. site/assets/photos/pisco-sour.webp (and site/assets/og-card.jpg)
+   Title: File:Pisco Sour 2.jpg
+   Author: Erich Wagner (www.eventografie.de)
+   Source: https://commons.wikimedia.org/wiki/File:Pisco_Sour_2.jpg
+   License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Changes: Cropped/resized to 800x1000 WebP (pisco-sour.webp); scaled onto a
+   matching dark backdrop at 1200x630 JPEG (og-card.jpg).
+
+2. site/assets/photos/botijas-ica.webp
+   Title: File:Botijos - Bodega El Catador.jpg
+   Author: 5snake5
+   Source: https://commons.wikimedia.org/wiki/File:Botijos_-_Bodega_El_Catador.jpg
+   License: CC0 1.0 Universal (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+   Changes: Cropped/resized to 800x600 WebP.
+
+3. site/assets/photos/alambique-1905.webp
+   Title: File:Alambique de pisco.jpg
+   Author: Futuropopular
+   Source: https://commons.wikimedia.org/wiki/File:Alambique_de_pisco.jpg
+   License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Changes: Cropped/resized to 800x600 WebP.
+
+4. site/assets/photos/copper-stills.webp
+   Title: File:Alambiques de Cobre.jpg
+   Author: Rjcastillo
+   Source: https://commons.wikimedia.org/wiki/File:Alambiques_de_Cobre.jpg
+   License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Changes: Cropped/resized to 800x600 WebP.
+
+5. site/assets/photos/quebranta-grapes.webp
+   Title: File:Cluster of Quebranta grape.jpg
+   Author: Agroecologist14
+   Source: https://commons.wikimedia.org/wiki/File:Cluster_of_Quebranta_grape.jpg
+   License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Changes: Cropped/resized to 800x600 WebP.
+
+6. site/assets/photos/elqui-valley.webp
+   Title: File:Valle del Elqui.jpg
+   Author: Yerko Montenegro
+   Source: https://commons.wikimedia.org/wiki/File:Valle_del_Elqui.jpg
+   License: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+   Changes: Cropped/resized to 800x600 WebP.
+
+7. site/assets/photos/oak-barrels-chile.webp
+   Title: File:Barricas de pisco Mistral.jpg
+   Author: Rjcastillo
+   Source: https://commons.wikimedia.org/wiki/File:Barricas_de_pisco_Mistral.jpg
+   License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Changes: Cropped/resized to 800x600 WebP.
+
+8. site/assets/photos/muelle-pisco.webp
+   Title: File:Muelle Pisqueño.jpg
+   Author: Kevo287
+   Source: https://commons.wikimedia.org/wiki/File:Muelle_Pisque%C3%B1o.jpg
+   License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Changes: Cropped/resized to 800x600 WebP.
+
+9. site/assets/photos/pisco-punch.webp
+   Title: File:Pisco Punch.jpg
+   Author: Ministerio de Relaciones Exteriores
+   Source: https://commons.wikimedia.org/wiki/File:Pisco_Punch.jpg
+   License: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+   Changes: Cropped/resized to 800x600 WebP.
+
+10. site/assets/photos/montgomery-block-1862.webp
+    Title: File:Montgomery Block, 1862.jpg
+    Author: George Robinson Fardon
+    Source: https://commons.wikimedia.org/wiki/File:Montgomery_Block,_1862.jpg
+    License: Public domain
+    Changes: Cropped/resized to 800x600 WebP.
+
+Any adapted versions of CC BY-SA photographs listed above remain available
+under their respective Creative Commons ShareAlike licenses. Original source
+files and complete license deeds are linked on each Wikimedia Commons page.

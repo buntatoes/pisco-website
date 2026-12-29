@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("pisco_color_scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (_) {}
+  </script>
+  <title>pisco.lol — Photographs and Facts About Pisco</title>
+  <meta name="description" content="A photo gallery and short field guide to Pisco: real documentary photographs from Peru, Chile, and San Francisco with verified facts and cocktail proportions.">
+  <meta name="theme-color" content="#6e1f2a">
+  <link rel="canonical" href="https://pisco.lol/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="pisco.lol">
+  <meta property="og:url" content="https://pisco.lol/">
+  <meta property="og:title" content="pisco.lol — Photographs and Facts About Pisco">
+  <meta property="og:description" content="Documentary photographs of Pisco distillation, vineyards, clay botijas, and cocktails, paired with verified historical facts.">
+  <meta property="og:image" content="https://pisco.lol/assets/og-card.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cut-crystal coupe glass containing a Pisco Sour topped with foam and bitters">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="pisco.lol — Photographs and Facts About Pisco">
+  <meta name="twitter:description" content="Real photographs of Pisco, its distillation, and its history across Peru, Chile, and San Francisco.">
+  <meta name="twitter:image" content="https://pisco.lol/assets/og-card.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/data.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="wordmark">pisco.lol</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#gallery">Photographs</a>
+        <a href="#facts">Facts</a>
+        <a href="#recipe">Pisco Sour</a>
+        <a href="#credits">Credits</a>
+      </nav>
+
+      <button type="button" class="theme-btn" id="theme-toggle" aria-label="Switch color theme">
+        <span class="theme-label-light">Light</span>
+        <span class="theme-label-dark">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="page">
+    <section class="hero" aria-labelledby="main-content">
+      <div class="hero-copy">
+        <h1 id="main-content" tabindex="-1">Pisco, in photographs and facts.</h1>
+        <p class="hero-lead">
+          A straightforward visual guide to South America's grape spirit—from clay botijas in Ica and copper stills in the Andes to Chile's Elqui Valley and 1800s San Francisco saloons.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#gallery" class="btn">Browse photographs</a>
+          <a href="#recipe" class="text-link">Pisco Sour proportions</a>
+        </div>
+
+        <aside class="hero-note" aria-label="Featured fact">
+          <div class="hero-note-head">
+            <span id="spotlight-cat">Distillation</span>
+            <button type="button" class="text-btn" id="next-fact-btn">Another fact</button>
+          </div>
+          <h2 id="spotlight-title">No wood aging or dilution in Peru</h2>
+          <p id="spotlight-text">
+            Peruvian Denomination of Origin rules require Pisco to be distilled once in copper stills directly to bottling strength (38% to 48% ABV), rested in inert vessels, and bottled without added water, sugar, or coloring.
+          </p>
+        </aside>
+      </div>
+
+      <figure class="hero-figure">
+        <img
+          src="/assets/photos/pisco-sour.webp"
+          alt="Cut-crystal coupe glass holding a Pisco Sour topped with egg-white foam and a swirl of aromatic bitters against a black studio backdrop"
+          width="800"
+          height="1000"
+          fetchpriority="high"
+        >
+        <figcaption>
+          <p><strong>Pisco Sour.</strong> Victor Vaughen Morris introduced an early version at Morris' Bar in Lima around 1916–1920; bartender Mario Bruiget later added egg white and Angostura bitters.</p>
+          <p class="credit-line">
+            Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisco_Sour_2.jpg" target="_blank" rel="noopener noreferrer">Erich Wagner (www.eventografie.de)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+          </p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="gallery-heading">Photographs &amp; Notes</h2>
+          <p class="section-desc">Real documentary photographs sourced from Wikimedia Commons, each paired with the history or craft behind it. Select any photograph to view it larger.</p>
+        </div>
+        <span class="result-count" id="photo-count">9 photographs</span>
+      </div>
+
+      <div class="gallery-controls">
+        <div class="filter-tabs" id="category-filters" role="group" aria-label="Filter photographs by subject"></div>
+
+        <search class="search-wrap">
+          <label for="photo-search" class="visually-hidden">Search photographs and facts</label>
+          <input id="photo-search" type="search" placeholder="Search captions or locations">
+        </search>
+      </div>
+
+      <div class="photo-grid" id="photo-grid"></div>
+    </section>
+
+    <section class="section" id="facts" aria-labelledby="facts-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="facts-heading">Key Facts</h2>
+          <p class="section-desc">Short notes on origins, appellation rules, grape varieties, and cocktail preparation.</p>
+        </div>
+      </div>
+
+      <ol class="facts-list" id="facts-list"></ol>
+    </section>
+
+    <section class="section" id="recipe" aria-labelledby="recipe-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="recipe-heading">Classic Pisco Sour Proportions</h2>
+          <p class="section-desc">Scale the standard bar ratio for one to twelve glasses.</p>
+        </div>
+        <button type="button" class="text-btn" id="copy-recipe-btn">Copy recipe</button>
+      </div>
+
+      <div class="recipe-layout">
+        <div class="recipe-controls">
+          <div class="range-row">
+            <label for="servings-range">Servings</label>
+            <span id="servings-display" class="tabular">2 glasses</span>
+          </div>
+          <input id="servings-range" class="range-input" type="range" min="1" max="12" value="2">
+
+          <div class="style-tabs" role="group" aria-label="Pisco Sour style">
+            <button type="button" class="tab-btn" id="style-peru-btn" aria-pressed="true">Peruvian (3 : 1 : 1)</button>
+            <button type="button" class="tab-btn" id="style-chile-btn" aria-pressed="false">Chilean (3 : 1 : 0.75)</button>
+          </div>
+
+          <p class="method-note">
+            Combine pisco, lime juice, syrup, and egg white in a shaker without ice and shake hard for 15 seconds to build foam. Add ice, shake 10 seconds to chill, double-strain into a chilled glass, and finish with three drops of aromatic bitters.
+          </p>
+        </div>
+
+        <ul class="ingredient-list" id="recipe-list" aria-label="Scaled Pisco Sour ingredients"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="credits" aria-labelledby="credits-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="credits-heading">Photo Credits</h2>
+          <p class="section-desc">All photographs are used under Creative Commons or Public Domain licenses from Wikimedia Commons. Resized WebP versions are adapted from the linked originals.</p>
+        </div>
+      </div>
+
+      <ul class="credits-list" id="credits-list"></ul>
+    </section>
+
+    <div id="live-announcer" class="visually-hidden" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="h-credit" href="https://h-lang.dev" target="_blank" rel="noopener noreferrer">
+        <img src="/assets/h-logo.png" alt="H Project logo" width="28" height="28" loading="lazy">
+        <span>Brought to you by, the H Project</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="https://h-lang.dev" target="_blank" rel="noopener noreferrer">h-lang.dev</a>
+        <a href="https://github.com/hlangdev/h-lang" target="_blank" rel="noopener noreferrer">H on GitHub</a>
+        <a href="https://github.com/buntatoes/pisco-website" target="_blank" rel="noopener noreferrer">Source</a>
+      </div>
+    </div>
+    <p class="footer-legal">
+      Copyright (c) 2026 buntatoes. All rights reserved. Third-party photographs are credited above and licensed separately via Wikimedia Commons.
+    </p>
+  </footer>
+
+  <dialog id="photo-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <div>
+        <p id="dialog-meta" class="dialog-meta"></p>
+        <h2 id="dialog-title"></h2>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="text-btn" value="close" autofocus>Close</button>
+      </form>
+    </div>
+
+    <div class="dialog-body">
+      <figure class="dialog-figure">
+        <img id="dialog-img" src="/assets/photos/botijas-ica.webp" alt="" width="800" height="600">
+      </figure>
+      <p id="dialog-fact" class="dialog-fact"></p>
+      <p id="dialog-detail" class="dialog-detail"></p>
+      <p id="dialog-credit" class="credit-line"></p>
+    </div>
+  </dialog>
+</body>
+</html>
